@@ -9,6 +9,7 @@ import JsonLd from "@/components/JsonLd";
 import { localBusinessSchema } from "@/lib/schema";
 import { OG_IMAGE } from "@/lib/seo";
 import { GoogleAdsScript, GtmNoScript, GtmScript } from "@/components/Gtm";
+import ConsentBanner from "@/components/ConsentBanner";
 
 const defaultTitle = "Ankara Köpek Eğitimi, Köpek Oteli ve Gündüz Bakım | Barkyard Ankara";
 const defaultDescription =
@@ -86,6 +87,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </main>
         <Footer />
         <MobileCtaBar />
+        <ConsentBanner />
         <JsonLd data={localBusinessSchema()} />
       </body>
     </html>
