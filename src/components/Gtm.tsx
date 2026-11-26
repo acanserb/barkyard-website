@@ -13,7 +13,8 @@ export function GtmScript() {
     <>
       <Script id="consent-default" strategy="beforeInteractive">
         {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
-gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500});`}
+gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500});
+try{if(localStorage.getItem('barkyard-consent')==='accepted'){gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}}catch(e){}`}
       </Script>
       <Script id="gtm" strategy="afterInteractive">
         {`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});
@@ -29,7 +30,8 @@ j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNo
  * Google Ads etiketi (gtag.js) — GTM kurulmadan doğrudan yüklenir.
  * site.googleAdsId boşsa hiçbir script yüklenmez.
  * Consent Mode v2 varsayılanı "denied" kalır (GtmScript ile aynı politika);
- * çerez onay paneli eklendiğinde gtag('consent','update',…) ile güncellenir.
+ * ziyaretçi ConsentBanner'da "Kabul et" deyince gtag('consent','update',…) ile güncellenir
+ * (önceki ziyarette verilen onay aşağıdaki başlangıç script'inde hemen uygulanır).
  * Onay verilmeden Google Ads yalnızca çerezsiz sinyal alır; url_passthrough açıktır.
  * Dönüşüm olayları src/lib/track.ts içinden gönderilir.
  */
@@ -43,6 +45,7 @@ export function GoogleAdsScript() {
       <Script id="google-ads-init" strategy="beforeInteractive">
         {`window.dataLayer=window.dataLayer||[];window.gtag=window.gtag||function(){dataLayer.push(arguments);};
 ${consentDefault}
+try{if(localStorage.getItem('barkyard-consent')==='accepted'){gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}}catch(e){}
 gtag('set','url_passthrough',true);
 gtag('js',new Date());
 gtag('config','${site.googleAdsId}');`}
