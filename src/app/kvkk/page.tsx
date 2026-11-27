@@ -14,7 +14,7 @@ export const metadata = pageMetadata({
  * ⚠️ BU METİN BİR TASLAKTIR — NİHAİ HUKUKİ METİN DEĞİLDİR.
  *
  * Aşağıdaki bölümlerde yalnızca sitenin bugünkü teknik yapısından DOĞRULANABİLEN
- * bilgiler kesin dille yazılmıştır (form verisi saklanmıyor, çerez kullanılmıyor vb.).
+ * bilgiler kesin dille yazılmıştır (form verisi saklanmıyor, çerezler onaya bağlı vb.).
  * İşletmeden teyit edilmesi gereken bilgiler "işletme tarafından tamamlanacaktır"
  * şeklinde açıkça belirtilmiştir. Eksik bilgilerin listesi için teslim raporuna bakın.
  *
@@ -102,14 +102,18 @@ export default function Page() {
             <section>
               <h2 className="mb-3 text-[1.5rem] text-ink-900">Çerezler</h2>
               <p>
-                Bu web sitesi şu anda analitik, reklam veya pazarlama amaçlı çerez kullanmamaktadır; ziyaretçi
-                istatistiği ölçen bir araç yüklü değildir. Yazı tipleri ve görseller kendi sunucumuzdan yüklenir.
-                &quot;Yol tarifi&quot; ve &quot;WhatsApp&quot; bağlantılarına tıkladığınızda Google Haritalar ve WhatsApp
-                kendi sayfalarında açılır; bu sayfalarda ilgili şirketlerin gizlilik politikaları geçerlidir.
+                Bu web sitesinde ziyaretçi istatistiklerini ölçmek için Google Analytics ve reklamlarımızın
+                performansını ölçmek için Google Ads etiketi kullanılmaktadır. Bu araçların çerezleri yalnızca
+                sitenin altında çıkan çerez şeridinde &quot;Kabul et&quot; seçeneğini işaretlemeniz halinde
+                kaydedilir. &quot;Reddet&quot; seçeneğini işaretlerseniz ölçüm çerezi kaydedilmez; Google&apos;a
+                yalnızca çerez içermeyen, kimliğinizi belirlemeye yönelik olmayan toplu sinyaller gönderilir.
+                Tercihiniz tarayıcınızda saklanır; tarayıcı verilerinizi temizleyerek tercihinizi
+                değiştirebilirsiniz.
               </p>
               <p className="mt-3">
-                İleride analitik veya reklam çerezleri kullanılmaya başlanırsa, bu çerezler onayınız alınmadan
-                çalıştırılmayacak ve bu metin güncellenecektir.
+                Yazı tipleri ve görseller kendi sunucumuzdan yüklenir. &quot;Yol tarifi&quot; ve
+                &quot;WhatsApp&quot; bağlantılarına tıkladığınızda Google Haritalar ve WhatsApp kendi
+                sayfalarında açılır; bu sayfalarda ilgili şirketlerin gizlilik politikaları geçerlidir.
               </p>
             </section>
 
