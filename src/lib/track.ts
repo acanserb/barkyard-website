@@ -1,10 +1,10 @@
 /**
  * Dönüşüm sinyali gönderimi.
  *
- * Olaylar yalnızca window.dataLayer'a yazılır. Sitede şu anda GTM/GA4 kurulu
- * DEĞİLDİR (site.gtmId boş); bu durumda dataLayer sayfa içinde kalır, hiçbir
- * yere gönderilmez ve çerez oluşturmaz. GTM kurulduğunda bu olaylar GA4
- * event'i olarak tanımlanır.
+ * Olaylar window.dataLayer'a yazılır (ileride GTM kurulursa oradan okunur).
+ * site.ga4Id doluysa aynı olay gtag ile GA4'e de gönderilir; WhatsApp ve
+ * telefon tıklamaları ayrıca Google Ads dönüşümü olarak gönderilir.
+ * Çerez kullanımı ConsentBanner'daki onaya bağlıdır (Consent Mode v2).
  *
  * Tanımlı olaylar:
  *   whatsapp_click          WhatsApp bağlantısına tıklama
@@ -41,7 +41,16 @@ export function track(event: EventName, params: Record<string, string> = {}) {
     page_path: window.location.pathname,
   });
 
-  // Google Ads dönüşümleri (ikincil). Aynı tıklama tek dönüşüm üretir;
+  // GA4 olayı (onay yoksa çerezsiz sinyal olarak gider).
+  if (site.ga4Id && typeof window.gtag === "function") {
+    window.gtag("event", event, {
+      ...params,
+      page_path: window.location.pathname,
+      send_to: site.ga4Id,
+    });
+  }
+
+  // Google Ads dönüşümleri. Aynı tıklama tek dönüşüm üretir;
   // GA4'ten ayrıca içe aktarılmamalıdır (çift sayım).
   const label =
     event === "whatsapp_click" || event === "lead_form_whatsapp_open"
