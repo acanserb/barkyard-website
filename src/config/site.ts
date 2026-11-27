@@ -75,6 +75,9 @@ export const site = {
   // Google Ads (hesap 625-129-9178). GTM kurulmadan doğrudan gtag ile yüklenir.
   // Boş bırakılırsa Google Ads etiketi yüklenmez.
   googleAdsId: "AW-18544927279",
+  // Google Analytics 4 ölçüm kimliği (G-XXXXXXXXXX). Google Ads ile aynı gtag.js üzerinden yüklenir.
+  // Boş bırakılırsa GA4 yüklenmez.
+  ga4Id: "G-2JGTD99WZY",
   // Dönüşüm etiketleri (ikisi de "İkincil" işlem; sayım: Bir)
   googleAdsLabels: {
     whatsapp: "aQsSCNn4664dEK_E9IpF",
