@@ -26,7 +26,7 @@ export default function ConsentBanner() {
   const [open, setOpen] = useState(false);
 
   useEffect(() => {
-    if (!site.googleAdsId && !site.gtmId) return;
+    if (!site.googleAdsId && !site.ga4Id && !site.gtmId) return;
     try {
       if (localStorage.getItem(CONSENT_KEY) === null) setOpen(true);
     } catch {
@@ -55,8 +55,8 @@ export default function ConsentBanner() {
     >
       <div className="mx-auto flex max-w-3xl flex-col gap-3 rounded-2xl border border-ink-900/10 bg-paper-50 p-4 shadow-lg sm:flex-row sm:items-center">
         <p className="flex-1 text-[15px] text-ink-900/80">
-          Reklamlarımızın performansını ölçmek için çerez kullanmak istiyoruz. Reddederseniz
-          ölçüm çerezi kaydedilmez.{" "}
+          Site kullanımını ve reklamlarımızın performansını ölçmek için çerez kullanmak
+          istiyoruz. Reddederseniz ölçüm çerezi kaydedilmez.{" "}
           <Link href="/kvkk/" className="font-semibold text-forest-800 underline">
             KVKK ve Gizlilik
           </Link>
