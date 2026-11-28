@@ -174,8 +174,8 @@ export default function Page() {
               {site.trainerName}
             </h2>
             <p className="mt-5 max-w-[56ch] text-[18px] leading-[1.65] text-ink-700">
-              Köpeklerle çalışmaya 2005&apos;te başladı. Yaklaşık 15 yıl boyunca hocası Tarkan Özvardar&apos;ın
-              yanında, kendi Doberman&apos;larıyla eğitim çalışmaları yaptı.
+              Köpeklerle çalışmaya 2005&apos;te başladı. Yaklaşık 15 yıl boyunca Tarkan Özvardar&apos;la
+              birlikte, kendi Doberman&apos;larıyla eğitim çalışmaları yaptı.
             </p>
             <ul className="mt-6 space-y-3 text-[17px] text-ink-700">
               {[
@@ -234,7 +234,7 @@ export default function Page() {
                 id="tesis-baslik"
                 eyebrow="Tesisimiz"
                 title="Köpeğinizi bırakacağınız yeri önce görün"
-                lead="Randevu alın, mümkünse köpeğinizle birlikte gelin. Kalacağı, oynayacağı ve çalışacağı alanları yerinde gezin."
+                lead="Tesisimizi yakından tanımak ve gezmek için sizi Barkyard'a bekliyoruz."
               />
               <ul className="mt-7 grid gap-2 sm:grid-cols-2">
                 {facilityHighlights.map((h) => (
