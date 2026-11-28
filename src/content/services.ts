@@ -46,7 +46,7 @@ export const services: Service[] = [
     navLabel: "Köpek Eğitimi",
     cardTitle: "Köpek Eğitimi",
     cardSummary:
-      "Temel itaat ve günlük yaşam becerileri. Program köpeğinizin yaşına ve mevcut davranışına göre belirlenir; siz de sürecin içinde olursunuz.",
+      "Değerlendirme, temel iletişim ve sizinle birlikte yapılan aktarım seansları. Program köpeğinizin yaşına ve mevcut davranışına göre belirlenir.",
     title: "Ankara'da köpek eğitimi",
     metaTitle: "Ankara Köpek Eğitimi | Temel İtaat Eğitimi",
     metaDescription:
@@ -59,7 +59,7 @@ export const services: Service[] = [
     primaryAction: "whatsapp",
     whatsappContext: "köpek eğitimi",
     forWhom: [
-      "Temel itaat ve günlük yaşam kurallarını öğrenmesi gereken yavru ve yetişkin köpekler",
+      "Sahibiyle iletişimini güçlendirmesi gereken yavru ve yetişkin köpekler",
       "Tasmayla yürüme, çağırınca gelme ve bekleme gibi becerilerde zorlanan köpekler",
       "Ev içi kurallar, tuvalet alışkanlığı ve misafir karşılama üzerine çalışması gereken köpekler",
       "Aşırı hareketli olan veya odaklanmakta zorlanan köpekler",
@@ -98,7 +98,7 @@ export const services: Service[] = [
     contactTitle: "Köpeğinizi anlatın",
     contactText: "Köpeğinizin yaşını, ırkını ve hangi konuda zorlandığınızı yazmanız yeterli. Size uygun programı ve en yakın başlangıç tarihini birlikte belirleyelim.",
     faq: [
-      { q: "Eğitim ne kadar sürer?", a: "Süre, köpeğin mevcut durumuna ve hedefe göre değişir. Temel itaat çalışmaları genellikle birkaç hafta sürer; davranış sorunlarında süreç daha uzun olabilir. Ön görüşmede size gerçekçi bir süre söyleriz. Kesin gün sayısı vaat eden yaklaşımlara temkinli yaklaşmanızı öneririz." },
+      { q: "Eğitim ne kadar sürer?", a: "Süre, köpeğin mevcut durumuna ve hedefe göre değişir. Eğitim çalışmaları genellikle birkaç hafta sürer; davranış sorunlarında süreç daha uzun olabilir. Ön görüşmede size gerçekçi bir süre söyleriz. Kesin gün sayısı vaat eden yaklaşımlara temkinli yaklaşmanızı öneririz." },
       { q: "Köpeğimi bırakıp eğitilmiş olarak alabilir miyim?", a: "Köpeğiniz tesiste kalarak da çalışabilir, ancak süreci sizin katılımınız olmadan tamamlamayız. Köpek burada öğrendiklerini evde sürdüremezse eğitim kalıcı olmaz. Bu nedenle aktarım seansları programın zorunlu bir parçasıdır." },
       { q: "Hangi yöntemi kullanıyorsunuz?", a: "Ödül ve yönlendirme temelli çalışıyoruz. Köpeğin öğrenmesini korkuya dayandıran yöntemler kullanmıyoruz. Kullandığımız her aracı ve nedenini size açıkça anlatırız." },
       { q: "Yavru köpek kaç aylıkken eğitime başlayabilir?", a: "Aşı takvimi tamamlandıktan sonra erken başlamak en verimlisidir. Aşı süreci devam ederken evde yapabileceğiniz çalışmalar için de yol gösteririz." },
