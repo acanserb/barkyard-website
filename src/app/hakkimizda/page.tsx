@@ -24,7 +24,7 @@ const principles = [
   },
   {
     title: "Sahibi sürecin içindedir",
-    text: "Köpek burada öğrendiklerini evde sürdüremezse eğitim kalıcı olmaz. Bu yüzden aktarım seansları ve yazılı ev planı her programın parçasıdır.",
+    text: "Köpek burada öğrendiklerini evde sürdüremezse eğitim kalıcı olmaz. Bu yüzden aktarım seansları her programın parçasıdır ve eğitim sonrasında da desteğimiz devam eder.",
   },
   {
     title: "Yapamayacağımızı söyleriz",
@@ -36,7 +36,7 @@ const principles = [
   },
   {
     title: "Tesisimiz gezilebilir",
-    text: "Köpeğinizin kalacağı, çalışacağı ve dinleneceği alanları randevuyla gezebilirsiniz.",
+    text: "Randevu alarak tesisimizi yakından tanıyabilir ve bizimle birlikte gezebilirsiniz.",
   },
   {
     title: "Sormadan bilgi veririz",
@@ -108,8 +108,8 @@ export default function Page() {
             <div className="mt-6 max-w-[62ch] space-y-4 text-[18px] leading-[1.7] text-ink-700">
               <p>
                 Köpeklerle çalışmaya 2005 yılında, henüz bir köpek sahibiyken başladı. Aynı dönemde tanıştığı
-                Tarkan Özvardar&apos;ın yanında yaklaşık 15 yıl boyunca kendi Doberman&apos;larıyla eğitim
-                çalışmaları yaptı.
+                Tarkan Özvardar&apos;la yaklaşık 15 yıl boyunca birlikte çalıştı ve kendi Doberman&apos;larıyla
+                eğitim çalışmaları yaptı.
               </p>
               <p>
                 Doberman&apos;larıyla Avrupa&apos;da yaklaşık 19 ülkede şov ve karakter sınavlarına katıldı. Bugün FCI
