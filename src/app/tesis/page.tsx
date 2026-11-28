@@ -74,7 +74,7 @@ export default function Page() {
           <div className="flex flex-col justify-center rounded-[2rem] bg-sage-100 px-6 py-10 sm:px-10 sm:py-14 lg:col-span-6 lg:px-12">
             <Breadcrumbs items={[{ name: "Tesisimiz" }]} />
             <h1 id="sayfa-baslik" className="max-w-[16ch] text-[2.375rem] sm:text-[3.25rem]">
-              Köpeğinizi bırakacağınız yeri önce görün
+              Sizi tesisimize bekliyoruz
             </h1>
             <p className="mt-6 max-w-[50ch] text-[18px] leading-[1.65] text-ink-700">
               Bir fotoğraf, köpeğin o alanda nasıl hareket ettiğini göstermez. Randevu alın, mümkünse köpeğinizle
