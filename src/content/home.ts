@@ -63,7 +63,7 @@ export const homeFaq: FaqItem[] = [
   },
   {
     q: "Barkyard yeni bir marka. Neden güveneyim?",
-    a: "Barkyard'ın arkasında köklü bir deneyim var. Eğitmenimiz Emre Sönmez, yaklaşık 15 yıl boyunca Tarkan Özvardar'la birlikte çalıştı; bugün bu deneyimi Barkyard'a taşıyor. Tesisimizi gezip eğitmenimizle tanışarak kararınızı kendiniz verebilirsiniz.",
+    a: "Barkyard, köpek eğitimi alanında uzun yıllara dayanan bir birikimle kuruldu. Eğitmenimiz Emre Sönmez, yaklaşık 15 yıl boyunca Tarkan Özvardar ile birlikte çalışarak edindiği bilgi ve tecrübeyi bugün Barkyard'da sürdürüyor. FCI Doberman, Schnauzer ve Rottweiler ırk hakemi olan eğitmenimizle tanışmak ve tesisimizi gezmek için sizi randevuyla ağırlamaktan memnuniyet duyarız.",
   },
   {
     q: "Köpek gezdirme hizmetiniz var mı?",
