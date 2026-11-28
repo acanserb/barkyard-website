@@ -233,7 +233,7 @@ export default function Page() {
               <SectionHeading
                 id="tesis-baslik"
                 eyebrow="Tesisimiz"
-                title="Köpeğinizi bırakacağınız yeri önce görün"
+                title="Tesisimizi yakından tanıyın"
                 lead="Tesisimizi yakından tanımak ve gezmek için sizi Barkyard'a bekliyoruz."
               />
               <ul className="mt-7 grid gap-2 sm:grid-cols-2">
