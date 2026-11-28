@@ -74,10 +74,8 @@ export const services: Service[] = [
     program: [
       { title: "Değerlendirme", text: "İlk görüşmede köpeğin mevcut davranışını, yaşadığı ortamı ve beklentilerinizi konuşuruz. Program bu görüşmeye göre hazırlanır." },
       { title: "Temel iletişim", text: "Odaklanma, isme tepki verme, ödül ve yönlendirmenin doğru kullanımı. Diğer bütün çalışmalar bu temel üzerine kurulur." },
-      { title: "Temel itaat", text: "Otur, yat, bekle, yanımda yürü ve çağırınca gel. Önce sakin ortamda, sonra dikkat dağıtıcıların olduğu ortamda çalışılır." },
-      { title: "Günlük yaşam becerileri", text: "Tasmayla düzgün yürüme, kapıda ve misafir geldiğinde sakin kalma, araca binme, veteriner ve tımar rutinlerine alışma." },
       { title: "Sahiple aktarım seansları", text: "Köpeğin öğrendiklerini sizinle birlikte tekrar ederiz. Bu adım atlanırsa öğrenilenler eve taşınmaz." },
-      { title: "Eğitim sonrası takip", text: "Program bitiminde evde nelere dikkat edeceğinizi yazılı olarak veririz ve kontrol seansı planlarız." },
+      { title: "Eğitim sonrası takip", text: "Eğitim sonrasında da desteğimiz devam eder. Süreç boyunca ihtiyaç duyduğunuzda yanınızdayız." },
     ],
     highlightsTitle: "Eğitim yaklaşımımız",
     highlights: [
@@ -90,7 +88,7 @@ export const services: Service[] = [
       { step: "Ön görüşme", text: "WhatsApp'tan veya telefonla köpeğinizi ve ihtiyacınızı anlatırsınız. Size uygun bir program olup olmadığını açıkça söyleriz." },
       { step: "Tesiste tanışma", text: "Köpeğinizle birlikte gelirsiniz. Tesisi görür, eğitmenle tanışırsınız." },
       { step: "Program", text: "Belirlenen içerik ve süreyle çalışmaya başlarız. Süreç boyunca sizi düzenli olarak bilgilendiririz." },
-      { step: "Aktarım ve teslim", text: "Öğrenilenleri sizinle birlikte tekrar ederiz. Evde uygulamanız gerekenleri yazılı olarak veririz." },
+      { step: "Aktarım ve teslim", text: "Öğrenilenleri sizinle birlikte tekrar ederiz. Eğitim sonrasında da desteğimiz devam eder." },
     ],
     conditions: [
       "Aşı ve iç/dış parazit uygulamaları güncel olmalıdır.",
@@ -123,7 +121,7 @@ export const services: Service[] = [
     heroImage: "/images/hizmetler/kopek-oteli.jpg",
     heroImageAlt: "Yumuşak yatağında dinlenen köpek",
     intro:
-      "Köpeğinizi birine emanet etmek kolay bir karar değil. Bu kararı kolaylaştırmak için her şeyi göstermeyi tercih ediyoruz: Rezervasyondan önce tesisi gezmenizi, köpeğinizin kalacağı yeri görmenizi ve günlük rutini öğrenmenizi öneriyoruz.",
+      "Köpeğinizi birine emanet etmek kolay bir karar değil. Bu kararı kolaylaştırmak için her şeyi göstermeyi tercih ediyoruz: Rezervasyondan önce tesisimizi gezmenizi ve günlük rutini öğrenmenizi öneriyoruz.",
     primaryAction: "whatsapp",
     whatsappContext: "köpek oteli ve konaklama",
     forWhom: [
@@ -151,7 +149,7 @@ export const services: Service[] = [
     highlights: [
       { title: "Konaklama alanları", text: "Her köpeğin kendine ayrılmış bir alanı vardır. Ortak alan kullanımı köpeklerin birbirine uyumuna göre belirlenir." },
       { title: "Beslenme", text: "Köpeğiniz alıştığı mamayı, alıştığı saatlerde ve miktarda yer. Ani mama değişikliği sindirim sorunlarına yol açabilir." },
-      { title: "Dinlenme ve açık alan", text: "Gün içinde en az iki açık alan seansı ve bunların arasında zorunlu bir dinlenme zamanı vardır." },
+      { title: "Dinlenme ve açık alan", text: "Gün içerisinde en az iki açık alan seansı yapılır. Hava koşullarına ve ihtiyaçlarına bağlı olarak köpeklerimiz günde 4–6 kez dışarı çıkarılır." },
       { title: "Sağlık ve acil durum", text: "Konaklamadan önce veterinerinizin ve acil durumda ulaşılacak kişinin bilgisini alırız. Bir sorun olduğunda önce sizi ararız; size ulaşılamayan acil durumlarda köpeğiniz gecikmeden veterinere götürülür ve size ayrıntılı bilgi verilir." },
     ],
     processTitle: "Rezervasyon nasıl yapılır?",
@@ -170,13 +168,13 @@ export const services: Service[] = [
     contactTitle: "Tarihleri yazın",
     contactText: "Konaklama tarihlerini, köpeğinizin yaşını ve ırkını yazmanız yeterli. Uygunluk durumunu ve tesis ziyareti için uygun günleri bildirelim.",
     faq: [
-      { q: "Köpeğim nerede uyuyor?", a: "Her köpeğin kendine ayrılmış bir alanı vardır. Ortak alan kullanımı köpeklerin birbirine uyumuna göre belirlenir. Kalacağı yeri konaklamadan önce yerinde görebilirsiniz." },
-      { q: "Köpeğim günde ne kadar dışarı çıkıyor?", a: "Günlük rutinde en az iki açık alan seansı vardır. Süre havaya, köpeğin enerjisine ve grubun durumuna göre değişir." },
+      { q: "Köpeğim nerede uyuyor?", a: "Her köpeğin kendine ayrılmış bir alanı vardır. Ortak alan kullanımı köpeklerin birbirine uyumuna göre belirlenir." },
+      { q: "Köpeğim gün içinde kaç kez dışarı çıkar?", a: "Köpeklerimiz hava koşullarına ve ihtiyaçlarına bağlı olarak günde 4–6 kez dışarı çıkarılır." },
       { q: "Köpeğim hastalanırsa ne oluyor?", a: "Konaklamadan önce veterinerinizin ve acil durumda ulaşılacak kişinin bilgisini alırız. Bir sorun olduğunda önce size haber veririz. Size ulaşılamayan acil durumlarda köpeğinizin sağlığı önceliklidir ve gecikmeden veterinere götürülür." },
       { q: "Kendi mamasını getirebilir miyim?", a: "Evet, kendi mamasını getirmenizi özellikle öneriyoruz. Ani mama değişikliği sindirim sorunlarına yol açabilir." },
       { q: "Konaklama sırasında bilgi alabilir miyim?", a: "Evet. Düzenli olarak fotoğraf ve durum bilgisi paylaşırız. İstediğiniz zaman yazıp sorabilirsiniz." },
       { q: "Kaç gün önceden rezervasyon yapmalıyım?", a: "Bayram ve yaz tatili gibi yoğun dönemlerde yerler erken doluyor. Bu dönemler için mümkün olduğunca önceden yazmanızı öneririz." },
-      { q: "Köpek oteli fiyatları nasıl belirleniyor?", a: "Ücret; konaklama süresine, köpeğinizin ihtiyaçlarına ve konaklama sırasında istediğiniz ek hizmetlere göre değişir. Tarihleri ve köpeğinizin yaşını, ırkını WhatsApp'tan yazarsanız size net fiyatı bildiririz." },
+      { q: "Köpek oteli fiyatları nasıl belirleniyor?", a: "Ücret; konaklama süresine ve konaklama sırasında istediğiniz ek hizmetlere göre değişir. Büyük ve küçük ırk ayrımı yapmıyoruz; köpeğinizin ırkı veya boyutu fiyatı değiştirmez. Tarihleri WhatsApp'tan yazarsanız size net fiyatı bildiririz." },
       { q: "Hayvan oteli olarak kedi veya başka evcil hayvan kabul ediyor musunuz?", a: "Barkyard yalnızca köpeklere hizmet veren bir tesis. Pet otel arayışınızda köpeğiniz için bahçeli, köpeklerin ihtiyaçlarına göre düzenlenmiş bir konaklama sunuyoruz." },
     ],
   },
@@ -294,7 +292,7 @@ export const services: Service[] = [
       { title: "Veterinere yönlendirme", text: "Ağrı veya başka bir tıbbi neden olabileceğini düşündüğümüzde, çalışmaya başlamadan önce veteriner değerlendirmesi isteriz." },
       { title: "Tetikleyici analizi", text: "Köpeği tepki vermeye iten mesafe, ses, nesne ve durumları tek tek belirleriz." },
       { title: "Kademeli çalışma", text: "Köpeğin tepki vermediği mesafeden başlarız ve toleransını onun hızına göre adım adım artırırız. Aceleci ilerlemek süreci geri götürür." },
-      { title: "Sahibin katılımı", text: "Evde riski azaltacak düzenlemeleri yazılı olarak veririz. Çalışmaların evde de aynı şekilde sürdürülmesi sürecin en önemli parçasıdır." },
+      { title: "Sahibin katılımı", text: "Evde riski azaltacak düzenlemeleri sizinle birlikte planlarız. Çalışmaların evde de aynı şekilde sürdürülmesi sürecin en önemli parçasıdır." },
       { title: "Uzun dönem takip", text: "Rehabilitasyon bir anda biten bir program değil, sürdürülen bir düzendir. Takip görüşmelerini buna göre planlarız." },
     ],
     highlightsTitle: "Gerçekçi beklentiler",

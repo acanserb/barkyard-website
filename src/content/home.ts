@@ -13,11 +13,11 @@ export const whyPoints = [
   },
   {
     title: "Sahibi sürecin içindedir",
-    text: "Köpeğinizin öğrendiklerini sizinle birlikte tekrar ederiz. Evde uygulamanız gerekenleri yazılı olarak veririz.",
+    text: "Köpeğinizin öğrendiklerini sizinle birlikte tekrar ederiz. Eğitim sonrasında da desteğimiz devam eder.",
   },
   {
     title: "Tesisi randevuyla gezebilirsiniz",
-    text: "Köpeğinizin kalacağı, oynayacağı ve çalışacağı alanları karar vermeden önce yerinde görürsünüz.",
+    text: "Karar vermeden önce randevu alarak tesisimizi yakından tanıyabilir ve bizimle birlikte gezebilirsiniz.",
   },
   {
     title: "Süreç boyunca düzenli bilgi",
@@ -39,7 +39,7 @@ export const howWeWork = [
   },
   {
     title: "Köpeğe uygun program",
-    text: "Süre, içerik ve çalışma biçimi köpeğin durumuna göre belirlenir. Ne yapılacağını size yazılı olarak iletiriz.",
+    text: "Süre, içerik ve çalışma biçimi köpeğin durumuna göre belirlenir.",
   },
   {
     title: "Süreç ve takip",
@@ -51,7 +51,7 @@ export const howWeWork = [
 export const homeFaq: FaqItem[] = [
   {
     q: "Tesisi önceden gezebilir miyim?",
-    a: "Evet, gezmenizi özellikle öneriyoruz. Randevu alın, mümkünse köpeğinizle birlikte gelin ve kalacağı ya da çalışacağı alanı yerinde görün.",
+    a: "Evet, tesisimizi gezmenizi özellikle öneriyoruz. Randevu alarak, mümkünse köpeğinizle birlikte gelebilir ve tesisimizi beraber gezebiliriz.",
   },
   {
     q: "Aşıları eksik olan köpekleri kabul ediyor musunuz?",
@@ -59,11 +59,11 @@ export const homeFaq: FaqItem[] = [
   },
   {
     q: "Ücretler nasıl belirleniyor?",
-    a: "Ücret; hizmete, süreye ve köpeğinizin ihtiyacına göre değişir. Köpeğinizin yaşını, ırkını ve ihtiyacınızı WhatsApp'tan yazarsanız size bilgi veririz.",
+    a: "Ücret; aldığınız hizmete ve süreye göre belirlenir. Pansiyon ve eğitim hizmetlerimizde büyük ve küçük ırk ayrımı yapmıyoruz; köpeğinizin ırkı veya boyutu fiyatı değiştirmez. İlgilendiğiniz hizmeti ve tarihleri WhatsApp'tan yazarsanız size bilgi veririz.",
   },
   {
     q: "Barkyard yeni bir marka. Neden güveneyim?",
-    a: "Barkyard markası 2026'da kuruldu. Aynı tesiste daha önce yaklaşık otuz yıl boyunca Köpek Koleji adıyla eğitim ve bakım hizmeti verildi; eğitmenimiz Emre Sönmez bu anlayışı yaklaşık 15 yıl boyunca hocası Tarkan Özvardar'ın yanında öğrendi. Yine de kararınızı bizim anlattıklarımıza göre değil, gördüklerinize göre vermenizi isteriz: Tesisi gezin, eğitmenle konuşun, sorularınızı sorun.",
+    a: "Barkyard'ın arkasında köklü bir deneyim var. Eğitmenimiz Emre Sönmez, yaklaşık 15 yıl boyunca Tarkan Özvardar'la birlikte çalıştı; bugün bu deneyimi Barkyard'a taşıyor. Tesisimizi gezip eğitmenimizle tanışarak kararınızı kendiniz verebilirsiniz.",
   },
   {
     q: "Köpek gezdirme hizmetiniz var mı?",
