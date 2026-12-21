@@ -48,10 +48,10 @@ export const services: Service[] = [
     cardSummary:
       "Değerlendirme, temel iletişim ve sizinle birlikte yapılan aktarım seansları. Program köpeğinizin yaşına ve mevcut davranışına göre belirlenir.",
     title: "Ankara'da köpek eğitimi",
-    metaTitle: "Ankara Köpek Eğitimi | Temel İtaat Eğitimi",
+    metaTitle: "Ankara Köpek Eğitim Merkezi | Gölbaşı Köpek Eğitimi",
     metaDescription:
-      "Ankara Gölbaşı'nda köpek eğitimi: temel itaat, tasmayla yürüyüş, çağırınca gelme ve ev içi kurallar. Sahibin katıldığı, köpeğe göre belirlenen program.",
-    keywords: ["ankara köpek eğitimi", "köpek eğitimi ankara", "köpek eğitmeni ankara", "temel itaat eğitimi", "gölbaşı köpek eğitimi", "köpek eğitimi"],
+      "Gölbaşı'ndaki köpek eğitim merkezimizde temel itaat, tasmayla yürüyüş, çağırınca gelme ve ev içi kurallar. Sahibin katıldığı, köpeğe göre hazırlanan program. Tesisi gezmek için yazın.",
+    keywords: ["ankara köpek eğitim merkezi", "gölbaşı köpek eğitim merkezi", "ankara köpek eğitimi", "köpek eğitimi ankara", "köpek eğitmeni ankara", "temel itaat eğitimi", "gölbaşı köpek eğitimi", "köpek eğitimi"],
     heroImage: "/images/hizmetler/kopek-egitimi.jpg",
     heroImageAlt: "Çimenlikte oturup sahibine dikkatle bakan köpek",
     intro:
@@ -187,9 +187,9 @@ export const services: Service[] = [
     cardSummary:
       "Siz işteyken köpeğiniz evde yalnız kalmak yerine gününü hareket, oyun ve dinlenme düzeniyle geçirir; akşam size döner.",
     title: "Ankara'da köpek gündüz bakımı ve kreşi",
-    metaTitle: "Köpek Gündüz Bakım Ankara | Köpek Kreşi",
+    metaTitle: "Köpek Kreşi Ankara | Gündüz Bakım, Oyun ve Deneme Günü",
     metaDescription:
-      "Ankara Gölbaşı'nda köpek gündüz bakımı ve köpek kreşi. Oyun, dinlenme, zihinsel aktivite ve gün sonu bilgilendirme. Deneme günü için WhatsApp'tan yazın.",
+      "Siz işteyken köpeğiniz evde yalnız kalmasın. Gölbaşı'ndaki bahçeli tesisimizde oyun, dinlenme ve zihinsel aktiviteyle geçen bir gün; akşam daha sakin bir köpek. Önce deneme günü.",
     keywords: ["köpek kreşi ankara", "köpek gündüz bakım ankara", "köpek kreşi", "gölbaşı köpek kreşi", "köpek gündüz bakım"],
     heroImage: "/images/hizmetler/gunduz-bakim.jpg",
     heroImageAlt: "Çimenlik alanda birlikte oynayan köpekler",

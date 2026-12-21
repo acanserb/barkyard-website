@@ -4,6 +4,7 @@ import { DirectionsLink, WhatsAppButton } from "@/components/actions";
 import { ClockIcon, MapPinIcon } from "@/components/icons";
 import MapBlock from "@/components/MapBlock";
 import JsonLd from "@/components/JsonLd";
+import ServiceLinks from "@/components/ServiceLinks";
 import { breadcrumbSchema } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
 import { isReal } from "@/lib/media";
@@ -179,6 +180,8 @@ export default function Page() {
           </div>
         </div>
       </Section>
+
+      <ServiceLinks title="Tesisimizde sunduğumuz hizmetler" />
 
       <CtaBlock
         title="Tesis ziyareti için randevu alın"

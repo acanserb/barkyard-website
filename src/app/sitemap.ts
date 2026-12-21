@@ -3,7 +3,9 @@ import { site } from "@/config/site";
 import { services } from "@/content/services";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date();
+  // lastmod her derlemede değişmesin: Google sürekli değişen tarihlere güvenmeyi bırakır.
+  // Bir sayfanın içeriği gerçekten değiştiğinde bu tarihi güncelleyin.
+  const lastModified = new Date("2026-12-21");
 
   const pages: { path: string; priority: number; changeFrequency: "weekly" | "monthly" | "yearly" }[] = [
     { path: "/", priority: 1, changeFrequency: "weekly" },
@@ -16,7 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return pages.map((p) => ({
     url: `${site.url}${p.path}`,
-    lastModified: now,
+    lastModified,
     changeFrequency: p.changeFrequency,
     priority: p.priority,
   }));
