@@ -2,6 +2,7 @@ import { site } from "@/config/site";
 import { CtaBlock, Figure, PageHero, Section, SectionHeading } from "@/components/ui";
 import { CheckIcon, PlusIcon } from "@/components/icons";
 import JsonLd from "@/components/JsonLd";
+import ServiceLinks from "@/components/ServiceLinks";
 import { breadcrumbSchema } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
 
@@ -250,6 +251,8 @@ export default function Page() {
           ))}
         </ul>
       </Section>
+
+      <ServiceLinks title="Hizmetlerimiz" />
 
       <CtaBlock
         title="Tesisi görmek için randevu alın"
